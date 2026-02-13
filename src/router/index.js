@@ -1,5 +1,4 @@
 import HomeView from '@/views/HomeView.vue';
-import OpinionesView from '@/views/OpinionesView.vue';
 
 import { createRouter, createWebHistory } from 'vue-router';
 
@@ -30,7 +29,7 @@ const router = createRouter({
       children: [
         {
           path: 'opiniones',
-          component: OpinionesView,
+          component: () => import('@/views/OpinionesView.vue'),
           props: true,
           name: 'Opiniones',
         },
